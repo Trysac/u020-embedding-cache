@@ -1,7 +1,6 @@
 # embedding-cache
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-embedding-cache)](https://pypi.org/project/trysac-embedding-cache/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-embedding-cache)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u020-embedding-cache/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u020-embedding-cache/actions/workflows/ci.yml)
 
 SQLite disk cache for embeddings keyed by content hash, model id and dimension, with batched misses, bit-exact float64 storage and LRU eviction
@@ -20,10 +19,12 @@ itself.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-embedding-cache
+pip install "git+https://github.com/Trysac/u020-embedding-cache"
 # or
-uv add trysac-embedding-cache
+uv add "git+https://github.com/Trysac/u020-embedding-cache"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
