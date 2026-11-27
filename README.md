@@ -8,8 +8,6 @@ SQLite disk cache for embeddings keyed by content hash, model id and dimension, 
 
 ## Problem
 
-## Problem
-
 Embedding the same text again on every run of an indexing job or test suite costs time and, with
 a hosted model, money. A common workaround is an ad hoc dictionary or pickle file keyed by the
 raw text, which is lost between processes, ignores which model produced the vector and stores
@@ -29,8 +27,6 @@ uv add trysac-embedding-cache
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
-
-## Usage
 
 ## Usage
 
